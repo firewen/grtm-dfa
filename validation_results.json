@@ -1,0 +1,61 @@
+{
+  "date": "2026-10-24",
+  "platform": "win32",
+  "python": "3.10.8",
+  "compiler": "GNU Fortran (conda-forge gcc 15.2.0-18) 15.2.0",
+  "checks": [
+    {
+      "name": "archive_verify",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "name": "build",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "name": "decision_tests",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "name": "three_model_regression",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "name": "custom_model",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "name": "m1_convergence",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "name": "budget_exhaustion",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "name": "invalid_eta",
+      "returncode": 2,
+      "passed": true
+    },
+    {
+      "name": "plot",
+      "returncode": 0,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "m1_result": {
+    "N": 32000,
+    "eta": 1e-06,
+    "HV": 1.3868955238487748,
+    "HV_RMS": 0.9806832297107377
+  },
+  "scope": "Fresh ZIP extraction in path with spaces; Windows only; no full 500-point rerun"
+}

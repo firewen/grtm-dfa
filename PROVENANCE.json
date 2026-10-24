@@ -1,0 +1,105 @@
+{
+  "release": "paper-snapshot-20261024",
+  "source_snapshot": "2026-10-20 pure GRTM production",
+  "manuscript": "论文初稿_CG_GRTM-DFA-v2.docx",
+  "manuscript_sha256": "aa457ae8588b7db23103cc3b8f56c5672278e81cf6bc88c1e57999e138f533c1",
+  "files": [
+    {
+      "file": "src/grtm_hvsr.f90",
+      "source": "benchmark/paper_completion_20261020/production/candidate_v1/grtm_hvsr.f90",
+      "sha256": "b9d350473d55376a320cd6160338435c461967ac5bca7a06cfdce0752f63473a"
+    },
+    {
+      "file": "src/body_driver.f90",
+      "source": "benchmark/paper_completion_20261020/production/candidate_v1/body_driver.f90",
+      "sha256": "4c9af656100f7685bfcc81ebad7ad11a34c34f7d59e8fe4eed737f318baa8123"
+    },
+    {
+      "file": "src/full_driver.f90",
+      "source": "benchmark/paper_completion_20261020/production/candidate_v1/full_driver.f90",
+      "sha256": "5865e1ec6e064c62bcf8312b1d8ba91663630898589f3681e911b5c772a5d2bf"
+    },
+    {
+      "file": "LICENSE",
+      "source": "LICENSE",
+      "sha256": "6f1e622c82a380075843bb084a7ec3b1f1d12a4a02526d75e78b0924a860aa75"
+    },
+    {
+      "file": "models/M1_baseline/model.input",
+      "source": "benchmark/paper_completion_20261020/production/fullband/surface/M1_baseline/model.input",
+      "sha256": "e722a3be83b1ae116c710d97566874ce29ecb6456eef5a012b1aa69bfe92de40"
+    },
+    {
+      "file": "models/M1_baseline/frequencies.txt",
+      "source": "benchmark/paper_completion_20261020/production/fullband/surface/M1_baseline/frequencies.txt",
+      "sha256": "efd3d9ae3bf6a5a14e76ae35e052bb2f18d4008e087044aa7252124d6934b51e"
+    },
+    {
+      "file": "models/M2_highfreq/model.input",
+      "source": "benchmark/paper_completion_20261020/production/fullband/surface/M2_highfreq/model.input",
+      "sha256": "5c72d3ccb903e64ec43f3c66a4345c6fbf3f11f1db28229aa201cc8e26eb49c4"
+    },
+    {
+      "file": "models/M2_highfreq/frequencies.txt",
+      "source": "benchmark/paper_completion_20261020/production/fullband/surface/M2_highfreq/frequencies.txt",
+      "sha256": "032b817ca59e958422c9d75a831af00be1ec31bed45f8a047a5e7ed1a539349e"
+    },
+    {
+      "file": "models/M3_thickslow/model.input",
+      "source": "benchmark/paper_completion_20261020/production/fullband/surface/M3_thickslow/model.input",
+      "sha256": "716bca9384fb78d23a45a7bc5f98ef4b415cc7d78b7d665910a6d746e8f93180"
+    },
+    {
+      "file": "models/M3_thickslow/frequencies.txt",
+      "source": "benchmark/paper_completion_20261020/production/fullband/surface/M3_thickslow/frequencies.txt",
+      "sha256": "cb1fa1262e47ac3b1ddef00ebdb13a0f1f24b0783322a82172417de4016c5e31"
+    },
+    {
+      "file": "models/M4_lvz/model.input",
+      "source": "benchmark/paper_completion_20261020/production/fullband/surface/M4_lvz/model.input",
+      "sha256": "87faa75b5d22e3f846e15835e4d381df0ecafd7752a824b37b952cd8adf55de8"
+    },
+    {
+      "file": "models/M4_lvz/frequencies.txt",
+      "source": "benchmark/paper_completion_20261020/production/fullband/surface/M4_lvz/frequencies.txt",
+      "sha256": "efd3d9ae3bf6a5a14e76ae35e052bb2f18d4008e087044aa7252124d6934b51e"
+    },
+    {
+      "file": "models/M5_multilayer/model.input",
+      "source": "benchmark/paper_completion_20261020/production/fullband/surface/M5_multilayer/model.input",
+      "sha256": "ec2ae61d01f6de35996a72fa45997af5373c9e501ac4d511083d2d7288665ca8"
+    },
+    {
+      "file": "models/M5_multilayer/frequencies.txt",
+      "source": "benchmark/paper_completion_20261020/production/fullband/surface/M5_multilayer/frequencies.txt",
+      "sha256": "4f838eceedea77a98a2135a37d6c1b8ef783e4b4e3bf97e3563700e661d88d4f"
+    },
+    {
+      "file": "reference/accepted.csv",
+      "source": "benchmark/paper_completion_20261020/production/fullband/accepted.csv",
+      "source_sha256": "e396efa35d7d1496f61b65c9e41161ae9fcfa62515b6ae4bb1af8a8f16420778",
+      "transformation": "Selected numerical columns; values unchanged"
+    },
+    {
+      "source": "benchmark/fullband_validation_20261018/body/summary.json",
+      "source_sha256": "938a6901d75058ba74f0ad245526c9584c857b2660b1b7fcdf6b78d0f041b090",
+      "transformation": "Numerical history extraction"
+    },
+    {
+      "source": "benchmark/fullband_validation_20261018/body/eta5_summary.json",
+      "source_sha256": "03b1e331b14959d111d47aac506911523042a87ac436c5c46027d44c2ca26bd9",
+      "transformation": "Numerical history extraction"
+    },
+    {
+      "source": "benchmark/fullband_validation_20261018/body/eta_followups.json",
+      "source_sha256": "097277cd43845302c90fdcd5904dcedea531313baf55490c133edb4e5497c86e",
+      "transformation": "Numerical history extraction"
+    },
+    {
+      "source": "benchmark/fullband_validation_20261018/body/nonnested_final.json",
+      "source_sha256": "862fd4a113a134e420bd96b2613a3771da117727690d7e18455a8f51d3f146ac",
+      "transformation": "Numerical nonnested checks"
+    }
+  ],
+  "note": "Body histories reused after the published numerical bridge; not new solver runs."
+}

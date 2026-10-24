@@ -1,0 +1,28 @@
+File name: Syn(thetic)Surf(ace)W(ave).dat
+(1). Calculation parameters:
+ 0.1
+ 50.0
+ 100
+(2). Parameters for phase-velocity searching:
+(2-1). threadhold values:
+0.000000
+0.000001
+0.010000
+0.050000
+(2-2). initial searching steps:
+0.000001
+0.000010
+0.000100
+0.001000
+(3). nmodecutoff
+1000 1000
+outlayer10
+file name:  media.dat
+total number of layers:  nly  ( <20 )
+5
+layer info
+1 0.000000 1.9000 0.300000 0.600000
+2 0.020000 2.0000 0.400000 0.800000
+3 0.050000 1.8000 0.200000 0.400000
+4 0.100000 2.1000 0.500000 1.000000
+5 0.200000 2.5000 1.000000 2.000000

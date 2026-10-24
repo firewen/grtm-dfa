@@ -1,0 +1,9 @@
+/build/
+/runs/
+__pycache__/
+*.pyc
+*.mod
+*.o
+*.exe
+*.dll
+.DS_Store

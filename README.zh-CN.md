@@ -2,7 +2,18 @@
 
 本包整理了论文所用的纯 GRTM CPU 实现，用于固体水平层状介质的 Rayleigh/Love 频散、面波模态权重、体波积分及扩散场 HVSR 计算。
 
-数值源码冻结自 2026-10-20 的论文生产版本，SHA-256 见 `PROVENANCE.json`。包标识为 `paper-snapshot-20261024`。仓库为 [firewen/grtm-dfa](https://github.com/firewen/grtm-dfa)，目前设为私有，需要授权访问；尚无公开发布版本或 DOI。
+## 配套论文与软件版本
+
+**GRTM-DFA: Stable Full-Wavefield Forward Modeling of Microtremor H/V Spectral Ratios for Thick Soft Sediments and Low-Velocity Zones**
+
+Jian Wen, Yang Yu, Zhengbo Li, Xiaofei Chen
+
+[GRTM-DFA v1.0](https://github.com/firewen/grtm-dfa/releases/tag/v1.0) 保留了 2026 年 10 月 20 日的论文数值实现。源码及其 SHA-256 见 `PROVENANCE.json`。可从发布页下载源码包，也可以用 Git 获取论文对应版本。
+
+```sh
+git clone --branch v1.0 --depth 1 https://github.com/firewen/grtm-dfa.git
+cd grtm-dfa
+```
 
 ## 安装与运行
 
@@ -50,4 +61,4 @@ python -m pip install -r requirements-plot.txt
 python plot_reference.py --output runs/reference.png
 ```
 
-详见 [英文主说明](README.md)、[数值约定](docs/NUMERICS.md)、[复现范围](docs/REPRODUCIBILITY.md) 和 [实际验证记录](VALIDATION.md)。发布时应上传本目录内的文件，不要上传原研究工作区、`build/` 或 `runs/`。
+详见 [英文主说明](README.md)、[数值约定](docs/NUMERICS.md)、[复现范围](docs/REPRODUCIBILITY.md) 和 [实际验证记录](VALIDATION.md)。

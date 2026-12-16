@@ -4,10 +4,20 @@ CPU forward modelling of Rayleigh/Love dispersion and diffuse-field horizontal-t
 
 [中文说明](README.zh-CN.md) · [Numerical conventions](docs/NUMERICS.md) · [Reproduction scope](docs/REPRODUCIBILITY.md)
 
-Repository: [firewen/grtm-dfa](https://github.com/firewen/grtm-dfa) (currently private; access requires authorization).
+## Paper and software
 
-This source snapshot accompanies the manuscript identified in `PROVENANCE.json`.
-It freezes the **20 October 2026 pure GRTM implementation**, including internal-anchor mode recovery, scale-invariant modal weights and midpoint body-wave integration. The package label is `paper-snapshot-20261024`; it is a local release candidate, not a published version or DOI.
+**GRTM-DFA: Stable Full-Wavefield Forward Modeling of Microtremor H/V Spectral Ratios for Thick Soft Sediments and Low-Velocity Zones**
+
+Jian Wen, Yang Yu, Zhengbo Li, Xiaofei Chen
+
+[GRTM-DFA v1.0](https://github.com/firewen/grtm-dfa/releases/tag/v1.0) accompanies this manuscript. It preserves the 20 October 2026 numerical implementation, including internal-anchor mode recovery, scale-invariant modal weights and midpoint body-wave integration.
+
+To reproduce the examples, download the source archive from the release page or use Git.
+
+```sh
+git clone --branch v1.0 --depth 1 https://github.com/firewen/grtm-dfa.git
+cd grtm-dfa
+```
 
 ## Quick start
 
@@ -90,4 +100,4 @@ The package covers elastic solid-layer CPU calculations. It does not claim a gen
 
 The existing project `LICENSE` (GNU AGPL version 3) is included unchanged. No external HV-DFA/disba/SASEM implementation, third-party executable, field waveform, or unpublished manuscript is distributed here. Dependencies must be obtained separately. The manuscript's attribution to these comparison methods remains relevant; they are not runtime dependencies of this package.
 
-Author names, final article title and DOI were not supplied as release metadata. They are intentionally not invented. Before a public version is cited, complete the items in [publication preparation](docs/PUBLISHING.md). A private repository is not a publicly accessible or DOI-bearing archive.
+See the [release notes and citation](docs/PUBLISHING.md) for the software reference and verification instructions.

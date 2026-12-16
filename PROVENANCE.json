@@ -1,8 +1,11 @@
 {
-  "release": "paper-snapshot-20261024",
+  "release": "v1.0",
+  "original_package": "paper-snapshot-20261024",
+  "manuscript_title": "GRTM-DFA: Stable Full-Wavefield Forward Modeling of Microtremor H/V Spectral Ratios for Thick Soft Sediments and Low-Velocity Zones",
+  "manuscript_authors": "Jian Wen, Yang Yu, Zhengbo Li, Xiaofei Chen",
   "source_snapshot": "2026-10-20 pure GRTM production",
-  "manuscript": "论文初稿_CG_GRTM-DFA-v2.docx",
-  "manuscript_sha256": "aa457ae8588b7db23103cc3b8f56c5672278e81cf6bc88c1e57999e138f533c1",
+  "original_draft": "论文初稿_CG_GRTM-DFA-v2.docx",
+  "original_draft_sha256": "aa457ae8588b7db23103cc3b8f56c5672278e81cf6bc88c1e57999e138f533c1",
   "files": [
     {
       "file": "src/grtm_hvsr.f90",

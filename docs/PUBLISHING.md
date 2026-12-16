@@ -1,11 +1,15 @@
-# Public-release preparation
+# GRTM-DFA v1.0
 
-This directory is self-contained. Upload its contents to the intended GitHub repository; do not upload the entire research workspace. The sibling ZIP is the corresponding source archive, and its SHA-256 is in the sibling `SHA256SUMS.txt`.
+## Software citation
 
-The repository is https://github.com/firewen/grtm-dfa (SSH: `git@github.com:firewen/grtm-dfa.git`), currently private. Before assigning a public release tag, complete author-maintained citation metadata. The manuscript filename and SHA-256 are recorded, but an author list, final article title and DOI must come from the authors. A private repository must not be described as a publicly available archive in the manuscript.
+Wen, J., Yu, Y., Li, Z., and Chen, X. GRTM-DFA (version 1.0) [Computer software]. GitHub. https://github.com/firewen/grtm-dfa/releases/tag/v1.0
 
-The root LICENSE is copied unchanged from the existing project. This package contains the project's source, portable wrappers, synthetic models and selected computed reference values. External comparison software and waveforms are not bundled.
+## Associated manuscript
 
-Recommended publication contents are all files listed by `MANIFEST.json` plus that manifest itself. `.gitignore` excludes build products and run directories. Keep this release snapshot's manifest intact; if files are subsequently edited, regenerate the manifest when preparing a new snapshot.
+Jian Wen, Yang Yu, Zhengbo Li, Xiaofei Chen. *GRTM-DFA: Stable Full-Wavefield Forward Modeling of Microtremor H/V Spectral Ratios for Thick Soft Sediments and Low-Velocity Zones*.
 
-The manuscript currently says that a citable archive has not been released. After actual publication, update its software-availability statement using the real repository URL, release tag and archive identifier. The local package date does not establish a public release date.
+## Verification
+
+Download the source archive from the [GRTM-DFA v1.0](https://github.com/firewen/grtm-dfa/releases/tag/v1.0) release page. Extract it and run `python grtm.py verify` from the repository root. The verifier checks the file hashes in `MANIFEST.json`, the numerical modules shared by the three Fortran sources, the frequency grids and the archived acceptance decisions for 500 points.
+
+The [reproduction guide](REPRODUCIBILITY.md) describes the included data and the scope of the validation. The [validation record](../VALIDATION.md) documents the original package tests. The source code is distributed under the [GNU AGPL v3](../LICENSE).
